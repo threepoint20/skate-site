@@ -15,6 +15,7 @@ export default function Navigation() {
     { href: '/guides', label: '滑板指南' },
     { href: '/equipment', label: '裝備介紹' },
     { href: '/blog', label: '部落格' },
+    { href: '/practice', label: '練習紀錄' },
     { href: '/contact', label: '聯絡我們' },
   ];
 
