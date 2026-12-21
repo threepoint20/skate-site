@@ -41,15 +41,9 @@ export function countWords(content: string): number {
   return cjk + words;
 }
 
-// 全站共用的聯絡與地址資訊（修改此處即可同步更新 Footer、Contact 頁面與 SEO 結構化資料）
+// 全站共用的聯絡資訊（修改此處即可同步更新 Footer 與 SEO 結構化資料）
 export const SITE_CONTACT = {
   email: 'threepoint20@gmail.com',
-  phone: '+886-912-345-678',
-  city: '新竹市',
-  streetAddress: '滑板街123號',
-  fullAddress: '新竹市滑板街123號',
-  centerName: 'SkateInfo 滑板資訊中心',
-  weekdayHours: '週一至週五：9:00 - 21:00',
-  weekendHours: '週六至週日：10:00 - 22:00',
-  phoneHours: '週一至週五 9:00-18:00',
+  threads: 'https://www.threads.com/@threepoint.shawn',
+  instagram: 'https://www.instagram.com/threepoint.shawn',
 } as const;

@@ -14,6 +14,7 @@ const PAGE_INFO = {
   contact: { name: '聯絡我們', url: '/contact' },
   blog: { name: '部落格', url: '/blog' },
   practice: { name: '練習紀錄', url: '/practice' },
+  vediocutlight: { name: 'VedioCutLight', url: '/vediocutlight' },
   admin: { name: '管理後台', url: '/admin' },
   'admin-images': { name: '圖片管理', url: '/admin/images' },
   'blog-new': { name: '新增文章', url: '/blog/new' },
@@ -53,6 +54,10 @@ export function generateBreadcrumbs(path: string, customItems?: BreadcrumbItem[]
 
     case '/practice':
       breadcrumbs.push(PAGE_INFO.practice);
+      break;
+
+    case '/vediocutlight':
+      breadcrumbs.push(PAGE_INFO.vediocutlight);
       break;
     
     case '/blog/new':

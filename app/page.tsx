@@ -145,6 +145,26 @@ export default function Home() {
         )}
       </section>
 
+      {/* VedioCutLight Section */}
+      <section className="px-6 py-24 bg-gradient-to-r from-violet-600 to-indigo-600 text-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-bold">VedioCutLight</h2>
+          <p className="mt-6 text-lg opacity-90 leading-relaxed">
+            每天錄練習影片，回家還要花一小時找片段、剪慢動作？
+            VedioCutLight 自動剪掉準備與等待、用敲板聲抓起跳做慢動作，
+            把剪片的時間省下來，再去練習。
+          </p>
+          <div className="mt-10">
+            <Link
+              href="/vediocutlight"
+              className="inline-block px-6 py-3 bg-white text-black rounded-lg text-lg font-semibold hover:bg-gray-100 transition"
+            >
+              免費下載 Mac 版
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Blog Preview Section */}
       <section className="px-6 py-24 bg-gray-50 text-black">
         <div className="max-w-4xl mx-auto">
