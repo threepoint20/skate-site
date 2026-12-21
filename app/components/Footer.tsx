@@ -43,6 +43,11 @@ export default function Footer() {
                   部落格
                 </Link>
               </li>
+              <li>
+                <Link href="/vediocutlight" className="text-gray-400 hover:text-white transition-colors">
+                  VedioCutLight
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -78,8 +83,18 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4">聯絡我們</h3>
             <ul className="space-y-2 text-gray-400">
               <li>📧 {SITE_CONTACT.email}</li>
-              <li>📱 {SITE_CONTACT.phone}</li>
-              <li>📍 {SITE_CONTACT.fullAddress}</li>
+              <li>
+                🧵{' '}
+                <a href={SITE_CONTACT.threads} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  Threads @threepoint.shawn
+                </a>
+              </li>
+              <li>
+                📷{' '}
+                <a href={SITE_CONTACT.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  Instagram @threepoint.shawn
+                </a>
+              </li>
             </ul>
           </div>
         </div>

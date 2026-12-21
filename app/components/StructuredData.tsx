@@ -12,17 +12,11 @@ export default function StructuredData() {
     "url": baseUrl,
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": SITE_CONTACT.phone,
       "email": SITE_CONTACT.email,
       "contactType": "customer service",
       "availableLanguage": ["zh-TW"]
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": SITE_CONTACT.streetAddress,
-      "addressLocality": SITE_CONTACT.city,
-      "addressCountry": "TW"
-    }
+    "sameAs": [SITE_CONTACT.threads, SITE_CONTACT.instagram]
   };
 
   return (

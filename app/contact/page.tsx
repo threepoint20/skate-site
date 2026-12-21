@@ -42,7 +42,7 @@ export default function Contact() {
             <div className="bg-white p-8 rounded-lg shadow-md">
               <h2 className="text-3xl font-bold mb-6 text-black">發送訊息</h2>
               <div className="mb-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg text-sm text-yellow-800">
-                線上表單尚未開通寄送功能，請先透過右側的電子郵件或電話與我們聯絡。
+                線上表單尚未開通寄送功能，請先透過電子郵件，或到 Threads／Instagram 私訊 @threepoint.shawn 與我們聯絡。
               </div>
               <form
                 className="space-y-6"
@@ -135,93 +135,11 @@ export default function Contact() {
                 </button>
                 {showNotice && (
                   <p role="alert" className="text-sm text-red-600">
-                    您的訊息「尚未」送出：線上表單目前還沒有串接寄信服務。請複製內容，改用右側的電子郵件或電話聯絡我們。
+                    您的訊息「尚未」送出：線上表單目前還沒有串接寄信服務。請複製內容，改用電子郵件，或到 Threads／Instagram 私訊 @threepoint.shawn 聯絡我們。
                   </p>
                 )}
               </form>
             </div>
-
-            {/* Contact Information (Temporarily Hidden) */}
-            {/* 
-            <div className="space-y-8">
-              <div>
-                <h2 className="text-3xl font-bold mb-6">聯絡資訊</h2>
-                <div className="space-y-6">
-                  <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                      <span className="text-blue-600 text-xl">📍</span>
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">地址</h3>
-                      <p className="text-gray-600">{SITE_CONTACT.fullAddress}</p>
-                      <p className="text-gray-600">{SITE_CONTACT.centerName}</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-                      <span className="text-green-600 text-xl">📞</span>
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">電話</h3>
-                      <p className="text-gray-600">{SITE_CONTACT.phone}</p>
-                      <p className="text-sm text-gray-500">{SITE_CONTACT.phoneHours}</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
-                      <span className="text-purple-600 text-xl">📧</span>
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">電子郵件</h3>
-                      <p className="text-gray-600">{SITE_CONTACT.email}</p>
-                      <p className="text-sm text-gray-500">24小時內回覆</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                      <span className="text-orange-600 text-xl">⏰</span>
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">營業時間</h3>
-                      <p className="text-gray-600">{SITE_CONTACT.weekdayHours}</p>
-                      <p className="text-gray-600">{SITE_CONTACT.weekendHours}</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div>
-                <h3 className="text-xl font-semibold mb-4">追蹤我們</h3>
-                <div className="flex space-x-4">
-                  <a href="#" className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center text-white hover:bg-blue-700 transition-colors">
-                    <span className="text-xl">f</span>
-                  </a>
-                  <a href="#" className="w-12 h-12 bg-pink-600 rounded-lg flex items-center justify-center text-white hover:bg-pink-700 transition-colors">
-                    <span className="text-xl">📷</span>
-                  </a>
-                  <a href="#" className="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center text-white hover:bg-red-700 transition-colors">
-                    <span className="text-xl">▶</span>
-                  </a>
-                  <a href="#" className="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center text-white hover:bg-green-700 transition-colors">
-                    <span className="text-xl">💬</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            */}
-          </div>
-        </div>
-      </section>
-
-      {/* Map Section */}
-      <section className="px-6 py-24 bg-gray-100">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 text-black">找到我們</h2>
-          <div className="bg-gray-300 h-96 rounded-lg flex items-center justify-center">
-            <p className="text-gray-600 text-lg">地圖位置 (Google Maps 整合)</p>
           </div>
         </div>
       </section>
@@ -234,7 +152,7 @@ export default function Contact() {
             <div className="border border-gray-200 rounded-lg p-6">
               <h3 className="text-lg font-semibold mb-3">如何報名滑板課程？</h3>
               <p className="text-gray-600">
-                您可以透過電話、電子郵件或填寫上方聯絡表單來報名課程。我們會在收到您的訊息後24小時內回覆。
+                您可以透過電子郵件，或到 Threads／Instagram 私訊 @threepoint.shawn 來詢問課程。我們會在收到您的訊息後24小時內回覆。
               </p>
             </div>
             
