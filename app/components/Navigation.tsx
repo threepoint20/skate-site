@@ -65,7 +65,8 @@ export default function Navigation() {
               )
             ))}
 
-            {/* 用戶狀態 */}
+            {/* 用戶狀態（僅管理員登入後顯示，公開導覽不放登入入口） */}
+            {isAdmin && (
             <UserStatus
               user={user}
               loading={loading}
@@ -73,11 +74,13 @@ export default function Navigation() {
               onLogin={login}
               onLogout={logout}
             />
+            )}
           </div>
 
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center space-x-2">
-            {/* 移動端用戶狀態 */}
+            {/* 移動端用戶狀態（僅管理員登入後顯示） */}
+            {isAdmin && (
             <UserStatus
               user={user}
               loading={loading}
@@ -85,7 +88,7 @@ export default function Navigation() {
               onLogin={login}
               onLogout={logout}
             />
-            
+            )}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="text-gray-700 hover:text-black focus:outline-none focus:text-black"

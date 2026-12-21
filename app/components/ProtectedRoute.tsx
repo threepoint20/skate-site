@@ -1,7 +1,8 @@
 'use client';
 
 import { useAuth } from './AuthProvider';
-import { ReactNode } from 'react';
+import { ReactNode, useState } from 'react';
+import LoginModal from './LoginModal';
 import Link from 'next/link';
 
 interface ProtectedRouteProps {
@@ -15,7 +16,8 @@ export default function ProtectedRoute({
   requiredPermission, 
   fallback 
 }: ProtectedRouteProps) {
-  const { user, loading, hasPermission } = useAuth();
+  const { user, loading, hasPermission, login } = useAuth();
+  const [showLoginModal, setShowLoginModal] = useState(false);
 
   if (loading) {
     return (
@@ -39,8 +41,14 @@ export default function ProtectedRoute({
           </p>
           <div className="space-y-3">
             <p className="text-sm text-gray-500">
-              當前身份：{user?.role === 'administrator' ? '管理員' : '訪客'}
+              當前身份：{user?.role === 'administrator' ? '管理員' : '未登入'}
             </p>
+            <button
+              onClick={() => setShowLoginModal(true)}
+              className="inline-block px-6 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-700 transition-colors mr-3"
+            >
+              管理員登入
+            </button>
             <Link
               href="/blog"
               className="inline-block px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
@@ -48,6 +56,11 @@ export default function ProtectedRoute({
               返回部落格
             </Link>
           </div>
+          <LoginModal
+            isOpen={showLoginModal}
+            onClose={() => setShowLoginModal(false)}
+            onLogin={login}
+          />
         </div>
       </div>
     );
